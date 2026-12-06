@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Student\'s Reminder</string>
+    <string name="recommend_button">What should I work on next?</string>
+    <string name="add_task">Add Task</string>
+    <string name="empty_list">No assignments yet. Tap Add Task to create one.</string>
+    <string name="task_details">Due %1$s · %2$s</string>
+    <string name="recommendation_format">Next: %1$s\n%2$s · Due %3$s · %4$s</string>
+    <string name="no_outstanding">You have no outstanding assignments!</string>
+    <string name="task_name_hint">Assignment name</string>
+    <string name="course_hint">Course</string>
+    <string name="pick_date">Pick due date</string>
+    <string name="due_date_format">Due %1$s</string>
+    <string name="priority_label">Priority</string>
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="high">High</string>
+    <string name="minutes_hint">Estimated time in minutes (optional)</string>
+    <string name="notes_hint">Notes (optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="fill_required">Enter a name, course, and due date</string>
+    <string name="save_failed">The task could not be saved</string>
+    <string name="save_changes">Save changes</string>
+    <string name="mark_completed">Mark completed</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete this task?</string>
+    <string name="delete_message">This cannot be undone.</string>
+</resources>
