@@ -1,0 +1,1 @@
+Student's Reminder is an offline-first Android app (Java) that helps students organize assignments across courses. Users can add tasks with a due date, priority, and notes, edit or complete them, and get a recommendation for what to work on next. Tasks are stored locally with Room, and a Content Provider shares upcoming tasks with a companion app, Reminder Viewer.
